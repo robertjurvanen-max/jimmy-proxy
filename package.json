@@ -1,0 +1,12 @@
+{
+  "name": "jimmy-proxy",
+  "version": "1.0.0",
+  "description": "OpenAI-compatible proxy for Chat Jimmy's ultra-fast Llama 3.1 8B inference",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
